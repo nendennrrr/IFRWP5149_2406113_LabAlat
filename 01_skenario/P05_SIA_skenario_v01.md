@@ -5,4 +5,4 @@ Hasil Studi (KHS) untuk semester yang nilainya sudah dipublikasikan. Admin
 Akademik mengelola data mahasiswa: menambah data mahasiswa baru,
 mengubah data mahasiswa, dan menghapus data mahasiswa. Dua use case
 utama, Input Nilai Mata Kuliah dan Lihat KHS, ditunjukkan realisasinya oleh
-collaboration yang bersesuaian.
+collaboration yang bersesuaian
