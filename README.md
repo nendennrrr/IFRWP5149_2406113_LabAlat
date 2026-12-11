@@ -30,3 +30,5 @@
 # Pertemuan 8
 # CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE MODEL DESAIN.
 
+# Pertemuan 9
+# Dari Class dan Package ke Komponen Perangkat Luna
